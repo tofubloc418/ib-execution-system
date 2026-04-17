@@ -1,0 +1,32 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Environment variables
+.env
+
+# Data catalog
+catalog/
+*.parquet
+
+# Results
+*.csv
+
+# Private strategies (tracked: local/__init__.py, local/README.md only)
+src/strategies/local/**
+!src/strategies/local/__init__.py
+!src/strategies/local/README.md
+
+# Test strategy docs (harness / smoke-test; not committed)
+docs/strategies/test/
+
+# Private strategy docs (tracked: strategies/local/README.md only)
+docs/strategies/local/**
+!docs/strategies/local/README.md

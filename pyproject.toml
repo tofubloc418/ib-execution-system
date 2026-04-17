@@ -1,0 +1,17 @@
+[project]
+name = "nt-trading-system"
+version = "0.1.0"
+description = "Modular trading system framework using NautilusTrader"
+requires-python = ">=3.11"
+dependencies = [
+    "nautilus-trader",
+    "pandas",
+    "plotly",
+    "python-dotenv",
+    "requests",
+    "pyarrow",
+    "yfinance>=1.1.0",
+]
+
+[project.optional-dependencies]
+live = ["nautilus-ibapi", "docker"]
