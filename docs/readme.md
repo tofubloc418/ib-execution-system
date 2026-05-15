@@ -4,6 +4,7 @@
 
 | Document | Purpose |
 |----------|---------|
+| [prediction_markets/README.md](prediction_markets/README.md) | Polymarket/Kalshi integration notes, NautilusTrader scope, and [simple Polymarket live setup](prediction_markets/polymarket/simple_trading_implementation.md) |
 | [how_to_run.md](how_to_run.md) | Install, load data, backtests, Makefile targets |
 | [data_validation.md](data_validation.md) | Checking catalog Parquet quality with `scripts/validate_data.py` |
 | [docker_ib_setup.md](docker_ib_setup.md) | IB Gateway in Docker, live paper trading, ports, troubleshooting |
