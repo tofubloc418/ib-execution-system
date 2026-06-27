@@ -15,3 +15,4 @@ dependencies = [
 
 [project.optional-dependencies]
 live = ["nautilus-ibapi", "docker"]
+polymarket = ["py-clob-client-v2>=1.0.1,<2.0.0"]

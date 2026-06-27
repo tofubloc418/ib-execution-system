@@ -1,4 +1,4 @@
-.PHONY: setup sync patch-nautilus-ib load-data backtest chart all
+.PHONY: setup sync patch-nautilus-ib load-data backtest chart polymarket-smoke all
 
 # Canonical first-run / bootstrap command: installs deps and applies all
 # third-party patches in patches/. Safe to re-run — every patch is idempotent.
@@ -19,5 +19,8 @@ backtest:
 
 chart:
 	uv run src/tools/candlestick_chart.py --ticker AAPL
+
+polymarket-smoke:
+	uv run src/live/polymarket_runner.py --strategy test.polymarket_smoke --mode data
 
 all: load-data backtest
